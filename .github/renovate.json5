@@ -11,4 +11,14 @@
   "git-submodules": {
     enabled: true,
   },
+  "packageRules": [
+    {
+      "matchPackageNames": [
+        "androidGradlePlugin",
+        "com.android.application",
+        "com.android.application:com.android.application.gradle.plugin",
+      ],
+      "enabled": false,
+    },
+  ],
 }

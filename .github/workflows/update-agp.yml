@@ -1,0 +1,22 @@
+name: Update AGP
+on:
+  schedule:
+    - cron: '17 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: intellij-agp-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: matsudamper/actions/update-agp-for-intellij@f39b60e3c2f3c6d156b88694de8a3302a5488d06 # v1.4.1
+        with:
+          version_catalog: build-logic/libs.versions.toml
+          version_key: androidGradlePlugin
