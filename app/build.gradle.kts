@@ -6,6 +6,7 @@ plugins {
 android {
     namespace = "net.matsudamper.watchface"
     compileSdk = libs.versions.compileSdk.get().toInt()
+    compileSdkMinor = libs.versions.compileSdkMinor.get().toInt()
     buildToolsVersion = libs.versions.buildToolsVersion.get()
     defaultConfig {
         applicationId = "net.matsudamper.watchface"
