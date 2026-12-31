@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-CMDLINE_TOOLS_REVISION="16111833"
+CMDLINE_TOOLS_REVISION="17093898"
 # AGP の DEFAULT_BUILD_TOOLS_REVISION。compileSdk とは独立していて、
 # 揃えないと AGP がビルド中に別バージョンを取りに行く
 BUILD_TOOLS_VERSION="36.0.0"
